@@ -4,7 +4,6 @@
 
 <p align="center">
   <strong>Локальный ИИ · автоматизация · софт и железо</strong><br>
-  <a href="https://kelll31.github.io/business-card-website/">Личный сайт ↗</a>
 </p>
 
 <p align="center">
