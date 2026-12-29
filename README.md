@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/rustyardorg/rustyard/pulls?q=is%3Apr+is%3Amerged+author%3AKelll31">
-    <img src="https://rustyard.store/crew/deckhand.svg" alt="Rustyard crew: Deckhand" width="216">
+    <img src="https://rustyard.store/crew/crane-operator.svg" alt="Rustyard crew: Crane operator" width="216">
   </a>
 </p>
 
