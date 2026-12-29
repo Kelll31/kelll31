@@ -36,9 +36,7 @@ While working on [Russian localization](https://github.com/WAWELLC/rustyard/pull
 | Project | What I built |
 | --- | --- |
 | [Offload](https://github.com/Kelll31/offload/blob/main/README.en.md) | A Windows app that sets up a local coding model and connects it to development tools through MCP. |
-| [Atom Terminal Pet](https://github.com/Kelll31/Atom-Terminal-Pet) | A voice assistant that pairs an M5Stack device with a desktop service. You can interrupt it mid-sentence and continue without repeating the wake word. |
 | [KaliWSL-MCP](https://github.com/Kelll31/KaliWSL-MCP) | A Python service that organizes scope, evidence and review decisions for authorized security assessments. |
-| [ZYRON](https://github.com/Kelll31/ZYRON) | A C++ DJ application with a real-time audio engine, offline stem separation and automatic mixing. Currently in alpha. |
 | [1C Roadmap](https://github.com/Kelll31/1C-Roadmap) | An [interactive learning path](https://kelll31.github.io/1C-Roadmap/) in Russian with practical projects and milestones for aspiring 1C developers. |
 
 **Tools I use** · Python, PyTorch, OpenCV, CUDA, C++, Rust, TypeScript, Docker and Kubernetes
