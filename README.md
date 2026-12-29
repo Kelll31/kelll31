@@ -7,6 +7,12 @@
   <a href="https://kelll31.github.io/business-card-website/">Личный сайт ↗</a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/rustyardorg/rustyard/pulls?q=is%3Apr+is%3Amerged+author%3AKelll31">
+    <img src="https://rustyard.store/crew/deckhand.svg" alt="Rustyard crew: Deckhand" width="216">
+  </a>
+</p>
+
 ### Contribution Snake
 
 <picture>
