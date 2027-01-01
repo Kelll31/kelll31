@@ -22,7 +22,7 @@ I took a multi-agent platform for authorized security testing from prototype to 
 ## Open source
 
 <a href="https://github.com/rustyardorg/rustyard/pulls?q=is%3Apr+is%3Amerged+author%3AKelll31">
-  <img align="right" src="https://rustyard.store/crew/crane-operator.svg" alt="Rustyard crew · Crane operator" width="132">
+  <img align="right" src="https://rustyard.store/crew/foreman.svg" alt="Rustyard crew: Foreman" width="132">
 </a>
 
 **[Rustyard](https://github.com/rustyardorg/rustyard) · Contributor**
